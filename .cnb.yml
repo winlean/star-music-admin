@@ -11,6 +11,7 @@ main:
         GRADLE_USER_HOME: /root/.gradle
         CI_GRADLE: !reference [.cnb-gradle-command]
         CI_MAVEN_PUBLIC_URL: !reference [.cnb-maven-public-url]
+        CI_APT_PACKAGES: libatomic1
         GRADLE_MAX_WORKERS: "4"
         GRADLE_JVMARGS: -Xmx3g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8
         KOTLIN_DAEMON_JVMARGS: -Xmx2g -XX:MaxMetaspaceSize=768m
